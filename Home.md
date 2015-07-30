@@ -1,4 +1,4 @@
-# LAB-2
+### LAB-2
 1. What are the names of your controller methods?
 
 2. How many tables will your database contain?
