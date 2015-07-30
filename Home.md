@@ -1,11 +1,11 @@
-### LAB-2
+# LAB-2
 1. What are the names of your controller methods?
 
 2. How many tables will your database contain?
 
 3. What model types did you create, and what do they store?
 
-### LAB-2
+### LAB-3
 
 1. What class handles seeding the database?
 
