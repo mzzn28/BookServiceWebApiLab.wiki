@@ -1,10 +1,10 @@
 ### LAB-2
 1. What are the names of your controller methods?
-
+Ans:CRUD
 2. How many tables will your database contain?
-
+Ans: Two
 3. What model types did you create, and what do they store?
-
+Ans:book and author classes 
 ### LAB-3
 
 1. What class handles seeding the database?
