@@ -1,0 +1,1 @@
+Q-1:How does KO create  new book object to bind to the form element
