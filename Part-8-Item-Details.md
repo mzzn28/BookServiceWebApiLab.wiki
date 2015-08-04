@@ -1,6 +1,6 @@
 Q-1:what function manages the details binding?
 
-
+getBookDetail
 
 Q-2: How does the code know whether or not to display details?
 
