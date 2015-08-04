@@ -7,3 +7,5 @@ its the part of LINQ query that fetches particular entry from collection.
 Gets an object thet represents the reference navigation property from this entity to another entity.
 
 #### Q-3: what does Include() method do?
+
+it specifies the related object to include in the query result, in this case author is included to book.
